@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- Custom Global Styles --- */
+@layer base {
+  body {
+    @apply bg-eqx-bg text-slate-100 antialiased;
+  }
+}
+
+/* --- Reusable UI Components --- */
+@layer components {
+  .glass-card {
+    @apply bg-eqx-surface/80 backdrop-blur-xl border border-white/10 shadow-glass rounded-xl;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-gradient-to-r 
+           from-eqx-accent-soft to-eqx-accent px-4 py-2 text-sm font-medium 
+           text-slate-900 shadow-lg shadow-eqx-accent/40 hover:shadow-eqx-accent/60 
+           transition;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-white/10 bg-slate-900/60 px-3 py-2
+           text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none
+           focus:ring-2 focus:ring-eqx-accent-soft;
+  }
+}

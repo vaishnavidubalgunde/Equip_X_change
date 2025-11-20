@@ -1,0 +1,1 @@
+"""Sustainability impact tracking app."""
